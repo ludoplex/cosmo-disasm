@@ -161,9 +161,11 @@ disassembly logic across projects.
 
 ## License
 
-ISC License (permissive, BSD-like).
+GNU General Public License v3.0 or later (see [LICENSE](LICENSE)).
 
-Based on e9studio's disassembler (GPLv3+), rewritten for this library.
+The x86-64 and AArch64 decoders are derived from the GPLv3+ e9disasm code in
+[e9studio](https://github.com/ludoplex/e9studio) (Copyright (C) 2024 E9Patch Contributors),
+so the library as a whole is licensed GPL-3.0-or-later.
 
 ## Contributing
 

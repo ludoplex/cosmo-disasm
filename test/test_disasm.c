@@ -7,8 +7,8 @@
  *   3. Prologue/epilogue detection
  *   4. Architecture detection
  * 
- * Copyright (C) 2024-2026 Cosmopolitan Contributors
- * License: ISC
+ * Copyright (C) 2026 Vincent L. Anderson
+ * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 #include <stdio.h>

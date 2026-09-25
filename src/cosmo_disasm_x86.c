@@ -6,8 +6,9 @@
  * 
  * Based on e9studio's e9disasm_x86.c (GPLv3+), rewritten for cosmo-disasm.
  * 
- * Copyright (C) 2024-2026 Cosmopolitan Contributors
- * License: ISC
+ * Copyright (C) 2024 E9Patch Contributors (original e9disasm code, via e9studio)
+ * Copyright (C) 2026 Vincent L. Anderson
+ * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 #include "cosmo_disasm_x86.h"

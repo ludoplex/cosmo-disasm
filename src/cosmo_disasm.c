@@ -4,8 +4,8 @@
  * This file provides the unified API that dispatches to architecture-specific
  * backends (x86-64 and AArch64).
  * 
- * Copyright (C) 2024-2026 Cosmopolitan Contributors
- * License: ISC
+ * Copyright (C) 2026 Vincent L. Anderson
+ * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 #include "cosmo_disasm.h"

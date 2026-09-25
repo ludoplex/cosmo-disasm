@@ -12,8 +12,10 @@
  *   - llamafile-llm: JIT code introspection (future)
  *   - Any Cosmo project needing disassembly
  * 
- * Copyright (C) 2024-2026 Cosmopolitan Contributors
- * License: ISC (permissive, compatible with Cosmopolitan)
+ * Copyright (C) 2026 Vincent L. Anderson
+ * The x86-64 and AArch64 decoders derive from e9studio's e9disasm code,
+ * Copyright (C) 2024 E9Patch Contributors, licensed GPLv3+.
+ * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 #ifndef COSMO_DISASM_H
