@@ -11,6 +11,7 @@
 #include "cosmo_disasm.h"
 #include "cosmo_disasm_x86.h"
 #include "cosmo_disasm_arm64.h"
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
