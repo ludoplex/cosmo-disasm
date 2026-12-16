@@ -13,9 +13,12 @@ A lightweight, cross-platform disassembler library for x86-64 and AArch64, built
 
 ## Building
 
-Requires `cosmocc` (Cosmopolitan C Compiler) in your PATH.
+Requires cosmocc 5.0.0, pinned by version and sha256 in `cosmocc.mk`.
 
 ```bash
+# Fetch the pinned cosmocc into .cosmocc/5.0.0 (once)
+make toolchain
+
 # Build library and tests
 make
 
